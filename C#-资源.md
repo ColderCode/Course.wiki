@@ -1,0 +1,3 @@
+``` c#
+throw new NotImplementedException(); // :)
+```
